@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agentic Era - Salesforce Clone</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Top Navigation -->
+    <nav class="navbar">
+        <div class="nav-left">
+            <a href="#" class="logo">
+                <i class="fa-brands fa-salesforce" style="color: #00A1E0; font-size: 38px;"></i>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#">Products</a></li>
+                <li><a href="#">Industries</a></li>
+                <li><a href="#">Customers</a></li>
+                <li><a href="#">Events</a></li>
+                <li><a href="#">Learning</a></li>
+                <li><a href="#">Support</a></li>
+                <li><a href="#">Company</a></li>
+            </ul>
+        </div>
+        <div class="nav-right">
+            <div class="search-box">
+                <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" class="ai-search-icon">
+                    <circle cx="9" cy="14" r="4.5" stroke="#0176d3" stroke-width="2.5"></circle>
+                    <line x1="12.5" y1="17.5" x2="16.5" y2="21.5" stroke="#8b5cf6" stroke-width="2.5" stroke-linecap="round"></line>
+                    <path d="M16 2 Q16 6.5 20.5 6.5 Q16 6.5 16 11 Q16 6.5 11.5 6.5 Q16 6.5 16 2 Z" fill="#8b5cf6"></path>
+                </svg>
+                <input type="text" placeholder="Ask Agentforce an...">
+            </div>
+            <a href="#" class="nav-action-link">Contact Us</a>
+            <a href="#" class="icon-link"><i class="fa-solid fa-globe"></i></a>
+            <a href="#" class="icon-link"><i class="fa-regular fa-user"></i> Login</a>
+            <a href="#" class="btn btn-green">Start for free</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <img src="./assets/banner.png" alt="Banner" class="hero-bg-banner">
+        
+        <div class="hero-content">
+            <h1>Be limitless in the<br>agentic era.</h1>
+            <p>At Salesforce, we're not just shaping the future. We're turning big ideas into breakthroughs. At the world's trusted #1 AI CRM, humans and AI agents collaborate to drive efficiency, growth, and workforce transformation.</p>
+            <p class="secondary-p">Our values are our superpower. We're purpose-driven high performers, lifelong learners, and innovators shaping what's next in AI. Ready to solve challenges with agents and lead with impact?</p>
+            
+            <div class="hero-buttons">
+                <a href="#" class="btn btn-blue">Search jobs</a>
+                <a href="#" class="btn btn-outline-blue">Join our Talent Community</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Image Collage Section -->
+    <section class="collage-section">
+        <div class="video-presentation" id="videoContainer">
+            <video id="centerVideo" src="./assets/Video_C.mp4" poster="./assets/thumbail.png" preload="none"></video>
+            <button class="play-button" id="playBtn"><i class="fa-solid fa-play"></i></button>
+            <div class="video-overlay" id="vidOverlay"></div>
+        </div>
+    </section>
+
+    <!-- Info Section -->
+    <section class="info-section">
+        <h2>We're trailblazing, innovating,<br>and award-winning.</h2>
+        <p>We're one of the fastest-growing enterprise software companies and a leader in values,<br>philanthropy, and agent-centric innovation.</p>
+    </section>
+
+    <!-- EOE & Legal Section -->
+    <section class="legal-section">
+        <img src="./assets/robotw.webp" alt="Astro Robot Desktop" class="robot-banner">
+        
+        <div class="legal-content">
+            <h2>At Salesforce, we strive to create an<br>accessible and inclusive experience for all<br>candidates.</h2>
+            
+            <p>If you need a reasonable accommodation during the application or the recruiting process, please submit a request via this <a href="#">Accommodation Request Form</a>. Please note that Salesforce uses an automated employment decision tool to help our recruiters assess and evaluate candidates' resumes. If you do not want Salesforce to use this tool with your application, please submit a request via <a href="#">this form</a>.</p>
+            
+            <p><strong>Equal Opportunity Statement.</strong><br>
+            At Salesforce we believe that the business of business is to improve the state of our world. Each of us has a responsibility to drive Equality in our communities and workplaces. We are committed to creating a workforce that reflects society through inclusive programs and initiatives such as equal pay, employee resource groups, inclusive benefits, and more. Learn more about Equality at <a href="#">www.equality.com</a> and explore our company benefits at <a href="#">www.salesforcebenefits.com</a>.</p>
+            
+            <p>Salesforce is an equal opportunity employer and maintains a policy of non-discrimination with all employees and applicants for employment. What does that mean exactly? It means that at Salesforce, we believe in equality for all. And we believe we can lead the path to equality in part by creating a workplace that's inclusive, and free from discrimination. <a href="#">Know your rights: workplace discrimination is illegal <i class="fa-solid fa-arrow-up-right-from-square" style="font-size:0.8em; margin-left: 4px;"></i></a>. Any employee or potential employee will be assessed on the basis of merit, competence and qualifications &ndash; without regard to race, religion, color, national origin, sex, sexual orientation, gender expression or identity, transgender status, age, disability, veteran or marital status, political viewpoint, or other classifications protected by law. This policy applies to current and prospective employees, no matter where they are in their Salesforce employment journey. It also applies to recruiting, hiring, job assignment, compensation, promotion, benefits, training, assessment of job performance, discipline, termination, and everything in between. Recruiting, hiring, and promotion decisions at Salesforce are fair and based on merit. The same goes for compensation, benefits, promotions, transfers, reduction in workforce, recall, training, and education.</p>
+            
+            <p><strong>Salesforce welcomes all.</strong><br>
+            In the United States, compensation offered will be determined by factors such as location, job level, job-related knowledge, skills, and experience. Certain roles may be eligible for incentive compensation, equity, and benefits. More details about our company benefits can be found at the following link:<br>
+            <a href="#">https://www.salesforcebenefits.com <i class="fa-solid fa-arrow-up-right-from-square" style="font-size:0.8em; margin-left: 4px;"></i></a>.</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="footer-top">
+            <div class="footer-col col-brand">
+                <i class="fa-brands fa-salesforce footer-logo"></i>
+                <div class="social-icons">
+                    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+                    <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                    <a href="#"><i class="fa-brands fa-tiktok"></i></a>
+                </div>
+                <p class="contact-num">Call us at 1-800-664-9073</p>
+                <a href="#" class="contact-link">See all ways to contact us</a>
+            </div>
+            
+            <div class="footer-col">
+                <h3>New to Salesforce?</h3>
+                <ul>
+                    <li><a href="#">What is CRM?</a></li>
+                    <li><a href="#">Agentic Enterprise</a></li>
+                    <li><a href="#">Digital Marketing</a></li>
+                    <li><a href="#">Customer Service Software</a></li>
+                    <li><a href="#">Email Marketing</a></li>
+                    <li><a href="#">Ecommerce</a></li>
+                    <li><a href="#">Artificial Intelligence</a></li>
+                    <li><a href="#">AI Agents</a></li>
+                    <li><a href="#">SaaS</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-col">
+                <h3>About Salesforce</h3>
+                <ul>
+                    <li><a href="#">What is Salesforce?</a></li>
+                    <li><a href="#">Newsroom</a></li>
+                    <li><a href="#">Customer Success</a></li>
+                    <li><a href="#">Blog</a></li>
+                    <li><a href="#">Careers</a></li>
+                    <li><a href="#">Trust</a></li>
+                    <li><a href="#">Sustainability</a></li>
+                    <li><a href="#">Investors</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-col">
+                <h3>Popular Links</h3>
+                <ul>
+                    <li><a href="#">Salesforce Login</a></li>
+                    <li><a href="#">New Release Features</a></li>
+                    <li><a href="#">Find or Become a Partner</a></li>
+                    <li><a href="#">Dreamforce</a></li>
+                    <li><a href="#">Salesforce+</a></li>
+                    <li><a href="#">CRM Software</a></li>
+                    <li><a href="#">All Cloud Products</a></li>
+                    <li><a href="#">Product Pricing</a></li>
+                    <li><a href="#">Newsletter Sign Up <i class="fa-solid fa-arrow-up-right-from-square" style="font-size:0.8em; margin-left: 4px;"></i></a></li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <div class="footer-bottom-content">
+                <div class="footer-bottom-left">
+                    <button class="worldwide-btn"><i class="fa-solid fa-globe" style="font-size: 1.2rem;"></i> Worldwide <i class="fa-solid fa-chevron-down ms-1"></i></button>
+                </div>
+                <div class="footer-bottom-right">
+                    <ul class="legal-links">
+                        <li><a href="#">Legal</a></li>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Privacy Information</a></li>
+                        <li><a href="#">Responsible Disclosure</a></li>
+                        <li><a href="#">Trust</a></li>
+                        <li><a href="#">Contact</a></li>
+                        <li><a href="#">Cookie Preferences</a></li>
+                        <li><a href="#"><i class="fa-solid fa-toggle-on" style="color: #4a90e2; font-size: 1.1rem; margin-right:4px;"></i> Your Privacy Choices</a></li>
+                    </ul>
+                    <p class="copyright-text">
+                        &copy; Copyright 2026 Salesforce, Inc. <a href="#">All rights reserved</a>. Various trademarks held by their respective owners. Salesforce, Inc. Salesforce Tower, 415 Mission Street, 3rd Floor, San Francisco, CA 94105, United States
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- Script for Video Playback -->
+    <script>
+        const video = document.getElementById('centerVideo');
+        const playBtn = document.getElementById('playBtn');
+        const overlay = document.getElementById('vidOverlay');
+        const container = document.getElementById('videoContainer');
+
+        if (playBtn && video) {
+            playBtn.addEventListener('click', () => {
+                video.play();
+                playBtn.style.display = 'none';
+                if(overlay) overlay.style.display = 'none';
+                video.setAttribute('controls', 'controls');
+                container.classList.add('is-playing');
+            });
+        }
+    </script>
+</body>
+</html>
